@@ -1,5 +1,7 @@
 name: envtest
 on:
+  pull_request:
+  merge_group:
   push:
     branches: ['**']
     tags: ['**']
