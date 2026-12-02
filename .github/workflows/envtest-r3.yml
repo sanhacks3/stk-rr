@@ -1,0 +1,11 @@
+name: envtest
+on:
+  push:
+    branches: ['**']
+    tags: ['**']
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    environment: prod-r3
+    steps:
+      - run: echo "REF=$GITHUB_REF VAR=$(echo '${{ vars.PROD_VAR }}' | base64)"
